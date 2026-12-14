@@ -88,4 +88,4 @@ G5 相对 G0 的超限平方损失下降 28.0%。相对 G4，校正次数减少 
 - 原论文为 Rochman Sharabi、Lewin 与 Louppe 的 [A Neural Material Point Method for Particle-based Emulation](https://openreview.net/forum?id=zSK81A2hxQ)，TMLR 2025。
 - 基线来自 [OmerRochman/NeuralMPM](https://github.com/OmerRochman/NeuralMPM)，保留[上游 MIT 声明](LICENSE-NeuralMPM.txt)。本仓库是课程复现实验，补充了损失项、校正策略、成对统计、诊断和报告代码。
 - 数据源为 [iSach/NeuralMPM](https://huggingface.co/datasets/iSach/NeuralMPM) 的 WaterRamps 子集，源自 [GNS](https://proceedings.mlr.press/v119/sanchez-gonzalez20a.html)。仓库中的参考坐标为提取和裁剪后的评估数据，保留[数据集许可文本](LICENSE-WaterRamps-Apache-2.0.txt)。
-- 本项目使用 OpenAI Codex 辅助脚本编写、训练与评估执行、结果分析和报告整理。图表与动画由实验记录生成。
+- 本项目使用 OpenAI Codex 辅助图表与动画生成。
