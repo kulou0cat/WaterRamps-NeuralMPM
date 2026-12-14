@@ -1,0 +1,83 @@
+resumed after epoch=22 step=3960
+buffer=16 windows=1136 batches=9
+epoch=23 update=3970 loss=0.622361 lr=0.0009988
+epoch=23 update=3980 loss=0.702435 lr=0.000998792
+epoch=23 update=3990 loss=0.728046 lr=0.000998784
+epoch=23 update=4000 loss=0.582789 lr=0.000998776
+epoch=23 update=4010 loss=0.401763 lr=0.000998768
+epoch=23 update=4020 loss=0.421674 lr=0.00099876
+epoch=23 update=4030 loss=0.482504 lr=0.000998752
+epoch=23 update=4040 loss=0.312829 lr=0.000998743
+epoch=23 update=4050 loss=0.390872 lr=0.000998735
+epoch=23 update=4060 loss=0.284264 lr=0.000998727
+epoch=23 update=4070 loss=0.329811 lr=0.000998718
+epoch=23 update=4080 loss=0.258073 lr=0.00099871
+epoch=23 update=4090 loss=0.235683 lr=0.000998702
+epoch=23 update=4100 loss=0.250769 lr=0.000998693
+epoch=23 update=4110 loss=0.560631 lr=0.000998685
+epoch=23 update=4120 loss=0.309799 lr=0.000998676
+epoch=23 update=4130 loss=0.241427 lr=0.000998668
+epoch=23 update=4140 loss=0.323028 lr=0.000998659
+epoch=23 step=4140 loss=0.323028
+buffer=16 windows=1136 batches=9
+epoch=24 update=4150 loss=0.698397 lr=0.000998651
+epoch=24 update=4160 loss=0.513 lr=0.000998642
+epoch=24 update=4170 loss=0.483187 lr=0.000998634
+epoch=24 update=4180 loss=0.479735 lr=0.000998625
+epoch=24 update=4190 loss=0.446075 lr=0.000998616
+epoch=24 update=4200 loss=0.387459 lr=0.000998608
+epoch=24 update=4210 loss=0.430198 lr=0.000998599
+epoch=24 update=4220 loss=0.519381 lr=0.00099859
+epoch=24 update=4230 loss=0.477413 lr=0.000998581
+epoch=24 update=4240 loss=0.359525 lr=0.000998573
+epoch=24 update=4250 loss=0.29287 lr=0.000998564
+epoch=24 update=4260 loss=0.403408 lr=0.000998555
+epoch=24 update=4270 loss=0.279163 lr=0.000998546
+epoch=24 update=4280 loss=0.271467 lr=0.000998537
+epoch=24 update=4290 loss=0.354999 lr=0.000998528
+epoch=24 update=4300 loss=0.247085 lr=0.000998519
+epoch=24 update=4310 loss=0.262051 lr=0.00099851
+epoch=24 update=4320 loss=0.237065 lr=0.000998501
+epoch=24 step=4320 loss=0.237065
+buffer=16 windows=1136 batches=9
+epoch=25 update=4330 loss=0.698688 lr=0.000998492
+epoch=25 update=4340 loss=0.718868 lr=0.000998483
+epoch=25 update=4350 loss=0.586242 lr=0.000998474
+epoch=25 update=4360 loss=0.369553 lr=0.000998465
+epoch=25 update=4370 loss=0.600023 lr=0.000998456
+epoch=25 update=4380 loss=0.581161 lr=0.000998447
+epoch=25 update=4390 loss=0.528066 lr=0.000998437
+epoch=25 update=4400 loss=0.385975 lr=0.000998428
+epoch=25 update=4410 loss=0.387122 lr=0.000998419
+epoch=25 update=4420 loss=0.317896 lr=0.00099841
+epoch=25 update=4430 loss=0.367564 lr=0.0009984
+epoch=25 update=4440 loss=0.477102 lr=0.000998391
+epoch=25 update=4450 loss=0.312412 lr=0.000998382
+epoch=25 update=4460 loss=0.285163 lr=0.000998372
+epoch=25 update=4470 loss=0.298314 lr=0.000998363
+epoch=25 update=4480 loss=0.216725 lr=0.000998353
+epoch=25 update=4490 loss=0.306445 lr=0.000998344
+epoch=25 update=4500 loss=0.303394 lr=0.000998334
+epoch=25 step=4500 loss=0.303394
+buffer=16 windows=1136 batches=9
+epoch=26 update=4510 loss=0.558477 lr=0.000998325
+epoch=26 update=4520 loss=0.462922 lr=0.000998315
+epoch=26 update=4530 loss=0.484546 lr=0.000998306
+epoch=26 update=4540 loss=0.368994 lr=0.000998296
+epoch=26 update=4550 loss=0.384808 lr=0.000998287
+epoch=26 update=4560 loss=0.345666 lr=0.000998277
+epoch=26 update=4570 loss=0.454687 lr=0.000998267
+epoch=26 update=4580 loss=0.338981 lr=0.000998257
+epoch=26 update=4590 loss=0.369947 lr=0.000998248
+epoch=26 update=4600 loss=0.291827 lr=0.000998238
+epoch=26 update=4610 loss=0.306322 lr=0.000998228
+epoch=26 update=4620 loss=0.266344 lr=0.000998218
+epoch=26 update=4630 loss=0.246064 lr=0.000998209
+epoch=26 update=4640 loss=0.223734 lr=0.000998199
+epoch=26 update=4650 loss=0.31116 lr=0.000998189
+epoch=26 update=4660 loss=0.2142 lr=0.000998179
+epoch=26 update=4670 loss=0.218549 lr=0.000998169
+epoch=26 update=4680 loss=0.207756 lr=0.000998159
+epoch=26 step=4680 loss=0.207756
+val_mse=0.0205327
+training_complete epochs=26 updates=4680

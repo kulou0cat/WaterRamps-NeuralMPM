@@ -1,0 +1,5 @@
+group,executions,candidates,calls_bad_fewer,calls_bad_more,calls_bad_same,calls_hinge_lower,calls_hinge_higher,calls_hinge_lower_and_bad_more,cells_before,cells_after,avg_pct_delta,avg_hinge_drop_pct
+G0,0,750,0,0,750,0,0,0,10113,10113,0.0,0.0
+G4,750,750,9,96,645,594,0,96,9993,10211,0.10774788765580326,29.13667263830059
+G5,205,750,14,71,665,205,0,71,9906,10091,0.08744840190358519,25.70235402201978
+G6,380,750,4,49,697,297,0,49,10028,10140,0.04866220290657468,13.670896079000672

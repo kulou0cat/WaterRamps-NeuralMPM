@@ -1,0 +1,38 @@
+{
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.5.1+cu121",
+  "dt": 0.0025,
+  "args": {
+    "out": "work/ablation/main",
+    "first": 80,
+    "last": 89,
+    "g3": "checkpoints/G3",
+    "dev": "cuda",
+    "save": true
+  },
+  "ckpts": {
+    "G0": [
+      "checkpoints/G0/best.ckpt",
+      "05221e056ab82c565165f5babd1db92d322cc2bd3a913a3ea71abd51401c5352"
+    ],
+    "G1": [
+      "checkpoints/G1/training_state.pt",
+      "1dc49012cecc05722e2a182d98701c8da50f164cb012064b844071063492f0f6"
+    ],
+    "G2": [
+      "checkpoints/G2/training_state.pt",
+      "3063c8bf5b7a560dd706144999174cb94d6ac9aee4fdda780e7e7f6f98027241"
+    ],
+    "G3": [
+      "checkpoints/G3/training_state.pt",
+      "0a1982c789a31c0f6a1f6d10348c2f335f2e471d31e22e2582229ea771a71aa9"
+    ]
+  },
+  "source": {
+    "model.py": "49b9a3a8f1c7fb8fff00a0c01d2e3773d7ace5ffcb00bdec10c9c3bca8baeca2",
+    "simulation.py": "3f8af8a12e4dac3796ee3c4258fbe44fac9dd4e420bfc8328ec324916ccc8d6c",
+    "transfers.py": "7cb5cc091ea57a682e2d2e52ac3e2bc1726d1883faec9e583111cf4b76eea937",
+    "train.py": "4d4f45dbd332fc25b4e0d278f7dbf155abd03b9a47f441e9d03e762432c6d5f9",
+    "data.py": "6d3d7cd9ba5e06516012e48f38771cf63aa2eb2eb3f0266dad4cecd399dbc106"
+  }
+}

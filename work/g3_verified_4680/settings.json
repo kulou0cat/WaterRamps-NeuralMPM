@@ -1,0 +1,21 @@
+{
+  "out": "work/g3_verified_4680",
+  "g3": "outputs/G3_4680",
+  "groups": [
+    "G3"
+  ],
+  "first": 60,
+  "last": 60,
+  "frames": 32,
+  "alpha": 0.1,
+  "tau": 0.05,
+  "device": "cpu",
+  "bench": 0,
+  "check": false,
+  "save": false,
+  "root": "core",
+  "old_runs": "archive/runs",
+  "torch_version": "2.5.1+cu121",
+  "gpu": null,
+  "dt": 0.0025
+}

@@ -1,0 +1,14 @@
+{
+  "supervisor_pid": 30972,
+  "started_at": "2026-12-01T05:07:49+00:00",
+  "expected_updates": 135000,
+  "keeps_system_awake": true,
+  "stage": "failed",
+  "updated_at": "2026-12-01T13:50:08+00:00",
+  "micro_batch_size": 32,
+  "training_pid": 7980,
+  "epoch": 29,
+  "update": 5050,
+  "loss": 0.526197,
+  "message": "Training exited 4294967295: epoch=27 update=4800 loss=0.394951 lr=0.000998037\nepoch=27 update=4810 loss=0.40716 lr=0.000998027\nepoch=27 update=4820 loss=0.382542 lr=0.000998016\nepoch=27 update=4830 loss=0.287372 lr=0.000998006\nepoch=27 update=4840 loss=0.253652 lr=0.000997995\nepoch=27 update=4850 loss=0.271292 lr=0.000997985\nepoch=27 update=4860 loss=0.291168 lr=0.000997974\nepoch=27 step=4860 loss=0.291168\nbuffer=16 windows=1136 batches=9\nepoch=28 update=4870 loss=0.832626 lr=0.000997964\nepoch=28 update=4880 loss=0.663473 lr=0.000997953\nepoch=28 update=4890 loss=0.516273 lr=0.000997943\nepoch=28 update=4900 loss=0.488716 lr=0.000997932\nepoch=28 update=4910 loss=0.44979 lr=0.000997922\nepoch=28 update=4920 loss=0.298238 lr=0.000997911\nepoch=28 update=4930 loss=0.305019 lr=0.0009979\nepoch=28 update=4940 loss=0.357524 lr=0.00099789\nepoch=28 update=4950 loss=0.335777 lr=0.000997879\nepoch=28 update=4960 loss=0.474668 lr=0.000997868\nepoch=28 update=4970 loss=0.371282 lr=0.000997857\nepoch=28 update=4980 loss=0.34479 lr=0.000997847\nepoch=28 update=4990 loss=0.289994 lr=0.000997836\nepoch=28 update=5000 loss=0.230447 lr=0.000997825\nepoch=28 update=5010 loss=0.262106 lr=0.000997814\nepoch=28 update=5020 loss=0.22129 lr=0.000997803\nepoch=28 update=5030 loss=0.367526 lr=0.000997792\nepoch=28 update=5040 loss=0.247053 lr=0.000997781\nepoch=28 step=5040 loss=0.247053\nbuffer=16 windows=1136 batches=9\nepoch=29 update=5050 loss=0.526197 lr=0.00099777"
+}

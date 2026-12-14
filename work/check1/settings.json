@@ -1,0 +1,26 @@
+{
+  "out": "work/check1",
+  "g3": "checkpoints/G3",
+  "groups": [
+    "G0",
+    "G1",
+    "G2",
+    "G4",
+    "G5",
+    "G6"
+  ],
+  "first": 60,
+  "last": 60,
+  "frames": 32,
+  "alpha": 0.1,
+  "tau": 0.05,
+  "device": "cpu",
+  "bench": 1,
+  "check": true,
+  "save": true,
+  "root": "core",
+  "old_runs": "archive/runs",
+  "torch_version": "2.5.1+cu121",
+  "gpu": null,
+  "dt": 0.0025
+}

@@ -1,0 +1,19 @@
+{
+  "grid_size": [
+    64,
+    64
+  ],
+  "steps_per_call": 8,
+  "autoregressive_steps": 4,
+  "width": 64,
+  "depth": 4,
+  "batch_size": 128,
+  "epochs": 750,
+  "sims_in_memory": 16,
+  "passes_over_buffer": 20,
+  "lr": 0.001,
+  "min_lr": 1e-05,
+  "use_schedulers": true,
+  "val_steps": 0,
+  "micro_batch_size": 32
+}

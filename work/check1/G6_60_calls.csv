@@ -1,0 +1,5 @@
+frame,valid,bad_before,bad_after,trigger
+1,579,0,0,1
+9,560,0,0,0
+17,602,0,0,1
+25,562,0,0,0

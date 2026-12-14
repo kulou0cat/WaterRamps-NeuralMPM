@@ -1,0 +1,27 @@
+{
+  "checkpoint": "checkpoints/G0/best.ckpt",
+  "target_gradient_ratio": 0.1,
+  "lambda_disp": 14.822242,
+  "lambda_area": 0.0,
+  "micro_batch_size": 32,
+  "batches": [
+    {
+      "batch": 1,
+      "position_grad_norm": 7.515496253967285,
+      "displacement_grad_norm": 0.03841613978147507,
+      "lambda_disp_for_target": 19.56338220528703
+    },
+    {
+      "batch": 2,
+      "position_grad_norm": 11.991564750671387,
+      "displacement_grad_norm": 0.08090250194072723,
+      "lambda_disp_for_target": 14.82224215940434
+    },
+    {
+      "batch": 3,
+      "position_grad_norm": 8.99069881439209,
+      "displacement_grad_norm": 0.06272238492965698,
+      "lambda_disp_for_target": 14.334115044373934
+    }
+  ]
+}

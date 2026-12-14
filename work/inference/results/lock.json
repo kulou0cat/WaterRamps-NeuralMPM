@@ -1,0 +1,10 @@
+{
+  "alpha": 0.1,
+  "tau": 0.05,
+  "eligible_alpha": [],
+  "eligible_tau": [
+    0.01,
+    0.05
+  ],
+  "baseline_sha256": "05221e056ab82c565165f5babd1db92d322cc2bd3a913a3ea71abd51401c5352"
+}

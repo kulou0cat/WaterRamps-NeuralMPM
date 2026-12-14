@@ -1,0 +1,11 @@
+# Keep original bytes for code hashes and the SHA-256 manifest
+* -text
+*.npy binary
+*.npz binary
+*.ckpt binary
+*.pt binary
+*.pdf binary
+*.docx binary
+*.mp4 binary
+*.png binary
+*.gif binary

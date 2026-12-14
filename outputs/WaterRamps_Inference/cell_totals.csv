@@ -1,0 +1,4 @@
+group,executions,before,after,new,resolved,new_to_017,above_032_before,above_032_after,previously_bad_reduced,persisted
+G4,750,10088,10297,233,24,198,1522,1136,8856,10064
+G5,205,7683,7879,216,20,179,1330,1007,6548,7663
+G6,380,5264,5382,130,12,109,756,527,4610,5252

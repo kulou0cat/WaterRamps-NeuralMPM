@@ -1,0 +1,26 @@
+# Keep personal data and fresh runs out of public commits
+/data/
+/runs/
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+~$*
+*.h5
+*.hdf5
+*.zip
+node_modules/
+/work/word/report.docx
+/work/word/blackreport.docx
+/work/word/plain.docx
+/work/word/sourcehash.txt
+/work/word/pg-*.png
+/work/word/cross_preview.png
+/work/paper/identity.local.json

@@ -1,0 +1,7 @@
+# Training, evaluation and statistical plots. Install torch and PyG extensions first.
+numpy==1.26.4
+scipy==1.15.3
+matplotlib==3.10.3
+h5py==3.12.1
+natsort==8.4.0
+Pillow>=10

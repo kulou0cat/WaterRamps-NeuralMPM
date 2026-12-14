@@ -1,0 +1,33 @@
+{
+  "checkpoint": "checkpoints/G1/training_state.pt",
+  "source_steps": 4680,
+  "train_data": "data/WaterRamps/train",
+  "target_area_to_position_gradient_ratio": 0.05,
+  "lambda_disp": 14.822242,
+  "lambda_area": 2436.2994,
+  "area_epsilon": 0.016,
+  "micro_batch_size": 32,
+  "batches": [
+    {
+      "batch": 1,
+      "position_grad_norm": 7.598936557769775,
+      "area_grad_norm": 0.00019310871721245348,
+      "area_loss": 6.628829282817605e-06,
+      "lambda_area_for_target": 1967.528102164754
+    },
+    {
+      "batch": 2,
+      "position_grad_norm": 10.979371070861816,
+      "area_grad_norm": 0.00022532885486725718,
+      "area_loss": 8.639680686428619e-06,
+      "lambda_area_for_target": 2436.2993983459955
+    },
+    {
+      "batch": 3,
+      "position_grad_norm": 8.345905303955078,
+      "area_grad_norm": 0.00013463827781379223,
+      "area_loss": 5.485872975441453e-06,
+      "lambda_area_for_target": 3099.3805920102654
+    }
+  ]
+}

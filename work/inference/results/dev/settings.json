@@ -1,0 +1,16 @@
+{
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.5.1+cu121",
+  "frames": 598,
+  "checkpoint": 4680,
+  "dt": 0.0025,
+  "seed": 42,
+  "sha256": {
+    "best.ckpt": "05221e056ab82c565165f5babd1db92d322cc2bd3a913a3ea71abd51401c5352",
+    "best.json": "72b02d2d138302e5e9730738c14dd01cd30500ae9892a47aa12180143a21f818",
+    "ac_eval.py": "a93b77dc0a14fc8b3a20e206081ef9fc9a43bb537c86f394b5858fa988e3344d",
+    "simulation.py": "3f8af8a12e4dac3796ee3c4258fbe44fac9dd4e420bfc8328ec324916ccc8d6c",
+    "train.py": "4d4f45dbd332fc25b4e0d278f7dbf155abd03b9a47f441e9d03e762432c6d5f9",
+    "transfers.py": "7cb5cc091ea57a682e2d2e52ac3e2bc1726d1883faec9e583111cf4b76eea937"
+  }
+}

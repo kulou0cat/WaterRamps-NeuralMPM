@@ -1,0 +1,2 @@
+group,scene,pos_mse,vel_rmse,late_v2_ratio,late_gap,iou,chamfer,cells,pre_pct,area_pct,hinge_pre,hinge_post,trigger_pct,calls
+G3,60,2.5883480248012347e-06,0.08712577074766159,0.8943197727203369,0.10568022727966309,0.9568323550344803,0.0016765795659771567,2304,0.0,0.0,0.0,0.0,0.0,4
