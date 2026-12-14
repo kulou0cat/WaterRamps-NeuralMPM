@@ -3,6 +3,7 @@
 **WaterRamps 二维流体实验** ｜ [六页报告](work/paper/report.pdf) ｜ [可编辑 Word](outputs/report.docx) ｜ [完整对比动画](work/paper/WaterRamps_sim80.mp4) ｜ [复现指南](docs/reproduce.md)
 
 当水流经过斜坡时，限制局部面积变化，能否让水体形态和运动轨迹更接近参考仿真？本项目在 NeuralMPM 的 PIC 模式下比较两种做法。一种在训练时对面积变化施加惩罚，另一种在推演中检测变形，仅在需要时校正网络预测的位移。
+受限于时间和硬件条件本次实验仅训练了26轮，所以本次实验得到的结论在训练短程更具有参考价值。
 
 ![sim_80 参考轨迹与四组训练模型并排推演](outputs/preview.gif)
 
